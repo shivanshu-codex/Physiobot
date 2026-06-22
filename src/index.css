@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 20% 96%;
+    --foreground: 192 73% 21%;
+    --card: 0 0% 100%;
+    --card-foreground: 192 73% 21%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 192 73% 21%;
+    --primary: 192 73% 21%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 126 16% 55%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 126 16% 90%;
+    --muted-foreground: 136 14% 42%;
+    --accent: 262 100% 88%;
+    --accent-foreground: 192 73% 21%;
+    --destructive: 0 84% 75%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 126 16% 85%;
+    --input: 126 16% 85%;
+    --ring: 126 16% 55%;
+    --radius: 0.75rem;
+
+    /* Custom design tokens */
+    --deep-teal: #0F4C5C;
+    --sage-green: #7A9E7E;
+    --warm-cream: #F7F5F0;
+    --soft-lavender: #C9B1FF;
+    --dark-teal: #08262E;
+    --light-sage: #D4E4D5;
+    --muted-text: #5C7A6B;
+    --lavender-mist: #DDD6F3;
+    --blush-tint: #FAACA8;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--warm-cream);
+    color: var(--deep-teal);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Playfair Display', serif;
+  }
+
+  .font-body {
+    font-family: 'Inter', sans-serif;
+  }
+
+  .gradient-teal-sage {
+    background: linear-gradient(135deg, var(--deep-teal) 0%, var(--sage-green) 100%);
+  }
+
+  .gradient-hero {
+    background: linear-gradient(180deg, var(--warm-cream) 0%, #E8F0E9 50%, var(--lavender-mist) 100%);
+  }
+
+  .gradient-soft-lavender {
+    background: linear-gradient(135deg, var(--lavender-mist) 0%, var(--blush-tint) 100%);
+  }
+
+  .text-balance {
+    text-wrap: balance;
+  }
+}
