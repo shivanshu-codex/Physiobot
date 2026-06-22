@@ -79,3 +79,20 @@
     text-wrap: balance;
   }
 }
+
+@keyframes floatA {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-14px); }
+}
+@keyframes floatB {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(11px); }
+}
+@keyframes floatC {
+  0%, 100% { transform: translateY(-7px); }
+  50%       { transform: translateY(9px); }
+}
+@keyframes scrollPulse {
+  0%, 100% { opacity: 0.5; transform: translateY(0); }
+  50%       { opacity: 1;   transform: translateY(6px); }
+}
